@@ -1,0 +1,3 @@
+﻿This work is based on "Fuel Truck" (https://sketchfab.com/3d-models/fuel-truck-443da3cd0f4547c980e52168bfbe7b76) by simonthedigger (https://sketchfab.com/abdullahjavedyo90) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Изменения: ливрея перекрашена в цвета игры, логотипы и названия брендов (Shell, производителей грузовика) удалены; масштаб 0.88. Оригинальные текстуры — orig_*.png.

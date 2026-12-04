@@ -1,0 +1,11 @@
+Model Information:
+* title:	Woman
+* source:	https://sketchfab.com/3d-models/woman-bc07f14a40a84236b0a9d4b3bcdb751a
+* author:	joudni (https://sketchfab.com/joudni)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Woman" (https://sketchfab.com/3d-models/woman-bc07f14a40a84236b0a9d4b3bcdb751a) by joudni (https://sketchfab.com/joudni) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

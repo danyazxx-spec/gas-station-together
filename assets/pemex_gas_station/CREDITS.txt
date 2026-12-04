@@ -1,0 +1,3 @@
+﻿This work is based on "PEMEX Gas Station" (https://sketchfab.com/3d-models/pemex-gas-station-52e57fbbe5db48b1bd41a4939743d85b) by Paul (https://sketchfab.com/nathan.d1563) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Изменения: из меша убраны шланги и пистолеты; текстура перекрашена под бренд игры, логотипы и названия марки удалены (magistral_baseColor.png).

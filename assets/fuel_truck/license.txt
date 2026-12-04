@@ -1,0 +1,11 @@
+Model Information:
+* title:	Fuel Truck
+* source:	https://sketchfab.com/3d-models/fuel-truck-443da3cd0f4547c980e52168bfbe7b76
+* author:	simonthedigger (https://sketchfab.com/abdullahjavedyo90)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fuel Truck" (https://sketchfab.com/3d-models/fuel-truck-443da3cd0f4547c980e52168bfbe7b76) by simonthedigger (https://sketchfab.com/abdullahjavedyo90) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

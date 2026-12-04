@@ -1,0 +1,11 @@
+Model Information:
+* title:	Gas Tank
+* source:	https://sketchfab.com/3d-models/gas-tank-fcff049c431041a4889b836be5e93c93
+* author:	Herr Wolf (https://sketchfab.com/WOLF911)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Gas Tank" (https://sketchfab.com/3d-models/gas-tank-fcff049c431041a4889b836be5e93c93) by Herr Wolf (https://sketchfab.com/WOLF911) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

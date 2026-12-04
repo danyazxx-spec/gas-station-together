@@ -1,0 +1,6 @@
+﻿Модели: Poly Haven (https://polyhaven.com), лицензия CC0.
+street_lamp_01, metal_trash_can, modular_street_seating, planter_box_01, potted_plant_01,
+concrete_road_barrier, metal_jerrycan, tire_pump, old_tyre, WetFloorSign_01, fire_hydrant,
+CoffeeCart_01, plastic_crate_01, Barrel_01 — 1K glTF.
+
+Машины (если положить архив): Kenney Car Kit (https://kenney.nl/assets/car-kit), лицензия CC0.

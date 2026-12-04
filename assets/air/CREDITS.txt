@@ -1,0 +1,3 @@
+﻿This work is based on "Gas Station" (https://sketchfab.com/3d-models/gas-station-7cdcf415aa9f4f0cb34f20215b4b8251) by 26d63 (https://sketchfab.com/DeatheDis) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Изменения: используется как аппарат подкачки шин; запечённые шланги и пистолеты убраны, один пистолет используется как инструмент; текстуры уменьшены до 2048.

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Gas Station
+* source:	https://sketchfab.com/3d-models/gas-station-7cdcf415aa9f4f0cb34f20215b4b8251
+* author:	26d63 (https://sketchfab.com/DeatheDis)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Gas Station" (https://sketchfab.com/3d-models/gas-station-7cdcf415aa9f4f0cb34f20215b4b8251) by 26d63 (https://sketchfab.com/DeatheDis) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

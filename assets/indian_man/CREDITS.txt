@@ -1,0 +1,6 @@
+﻿Model: "Indian Man In Kurta" by Pixel_Monster (https://sketchfab.com/ar.jethin)
+Source: https://sketchfab.com/3d-models/indian-man-in-kurta-a7fcb7ce36984b1b860ac7e476033bb1
+License: Sketchfab Standard (https://sketchfab.com/licenses)
+
+Используется как мужская модель персонала. Анимация ходьбы сделана в коде.
+

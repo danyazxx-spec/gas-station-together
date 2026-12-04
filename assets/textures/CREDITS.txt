@@ -1,0 +1,2 @@
+﻿Текстуры: Poly Haven (https://polyhaven.com), лицензия CC0.
+asphalt_02, concrete_floor_02, sparse_grass — 1K JPG.

@@ -1,0 +1,4 @@
+﻿This work is based on ".Fuse Woman 1" (https://sketchfab.com/3d-models/fuse-woman-1-c6436897da494b4e8e1f8188aea620c6) by Leonardo Carvalho (https://sketchfab.com/livrosparacriancas) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Используется как модель персонала. Анимация ходьбы сделана в коде (поворотами костей скелета).
+

@@ -1,0 +1,23 @@
+Звуки игры — бесплатные записи под лицензией CC0 (общественное достояние, указание авторства не обязательно).
+Файлы обрезаны, превращены в бесшовные петли и выровнены по громкости (скрипт нарезки — в истории разработки).
+
+BigSoundBank (bigsoundbank.com, Joseph SARDIN), CC0:
+  engine.ogg    — №966  «Small gasoline engine»           https://bigsoundbank.com/UPLOAD/ogg/966.ogg
+  truck.ogg     — №1145 «Truck engine»                    https://bigsoundbank.com/UPLOAD/ogg/1145.ogg
+  pump.ogg      — №524  «Service station: Service»        https://bigsoundbank.com/UPLOAD/ogg/524.ogg
+  hiss.ogg      — №1487 «Air compressor»                  https://bigsoundbank.com/UPLOAD/ogg/1487.ogg
+  sizzle.ogg    — №144  «Frying pan #2»                   https://bigsoundbank.com/UPLOAD/ogg/144.ogg
+  wind.ogg      — №907  «Wind in shrub»                   https://bigsoundbank.com/UPLOAD/ogg/907.ogg
+  rain.ogg      — №1019 «Summer Rain on Terrace»          https://bigsoundbank.com/UPLOAD/ogg/1019.ogg
+  crickets.ogg  — №1020 «Field cricket»                   https://bigsoundbank.com/UPLOAD/ogg/1020.ogg
+  spray.ogg     — №48   «Spray»                           https://bigsoundbank.com/UPLOAD/ogg/48.ogg
+  bird.ogg      — №100  «Forest»                          https://bigsoundbank.com/UPLOAD/ogg/100.ogg
+  beep.ogg, cash.ogg — №1417 «Beep of a Cash Register #1» https://bigsoundbank.com/UPLOAD/ogg/1417.ogg
+  coins.ogg, cash.ogg — №193 «Coins #1»                   https://bigsoundbank.com/UPLOAD/ogg/193.ogg
+  thud.ogg      — №806  «Punch #3»                        https://bigsoundbank.com/UPLOAD/ogg/806.ogg
+  door.ogg      — №1526 «Car Door #4»                     https://bigsoundbank.com/UPLOAD/ogg/1526.ogg
+  keypad.ogg    — №176  «Mobile key»                      https://bigsoundbank.com/UPLOAD/ogg/176.ogg
+
+Kenney «Interface Sounds» 1.0 (www.kenney.nl), CC0 — через зеркало https://github.com/Calinou/kenney-interface-sounds:
+  click.ogg — click_004, select.ogg — select_001, confirm.ogg — confirmation_001,
+  error.ogg — error_004, drop.ogg — drop_002

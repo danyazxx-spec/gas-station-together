@@ -1,0 +1,3 @@
+﻿This work is based on "Gas Tank" (https://sketchfab.com/3d-models/gas-tank-fcff049c431041a4889b836be5e93c93) by Herr Wolf (https://sketchfab.com/WOLF911) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Изменения: масштаб (сантиметры -> метры), текстуры уменьшены до 2048.

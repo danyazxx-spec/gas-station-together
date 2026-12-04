@@ -1,0 +1,20 @@
+Gas Station Together — авторы ресурсов
+
+3D-модели (sketchfab.com):
+  • «Generic passenger car pack» — Comrade1280, лицензия CC BY 4.0 (машины клиентов)
+  • «PEMEX Gas Station» — Paul, CC BY 4.0 (топливные колонки; модель изменена: шланги и пистолеты вырезаны, перекрашена, логотипы убраны)
+  • «Gas Station» — 26d63, CC BY 4.0 (аппарат подкачки шин)
+  • «Fuel Truck» — simonthedigger, CC BY 4.0 (бензовоз; перекрашен, логотипы убраны)
+  • «Gas Tank» — Herr Wolf, CC BY 4.0 (резервуар топлива)
+  • «.Fuse Woman 1» — Leonardo Carvalho, CC BY 4.0 (персонал, покупатели)
+  • «Indian Man In Kurta» — Pixel_Monster, Sketchfab Standard License (персонал, покупатели, коллекторы)
+  Лицензия CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+Модели и текстуры окружения — Poly Haven (polyhaven.com), CC0.
+
+Звуки — CC0 (общественное достояние):
+  • BigSoundBank (bigsoundbank.com, Joseph Sardin): двигатели, колонка, касса, монеты, дождь, ветер,
+    сверчки, птицы, компрессор, спрей, гриль, удары, двери машин
+  • Kenney «Interface Sounds» (kenney.nl): щелчки интерфейса
+
+Движок — Godot Engine (godotengine.org), лицензия MIT.
